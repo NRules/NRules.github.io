@@ -1,4 +1,5 @@
 {
+  "docfx_version": "2.81.0+ba844df625370a6bd7c1ecab0d0ec4d1d9128ac4",
   "source_base_path": "/Users/snikolayev/Dev/GitHub/NRules/docs",
   "xrefmap": "xrefmap.yml",
   "files": [
@@ -18,7 +19,11 @@
           "relative_path": "api/NRules.Activation.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Activation",
+      "Summary": "<p sourcefile=\"api/NRules.Activation.yml\" sourcestartlinenumber=\"1\">Represents a match of all rule's conditions.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -28,7 +33,11 @@
           "relative_path": "api/NRules.AgendaExpressionEvaluationException.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.AgendaExpressionEvaluationException",
+      "Summary": "<p sourcefile=\"api/NRules.AgendaExpressionEvaluationException.yml\" sourcestartlinenumber=\"1\">Represents errors that occur while evaluating agenda expression.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -38,7 +47,11 @@
           "relative_path": "api/NRules.AgendaFilters.AgendaContext.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.AgendaFilters.AgendaContext",
+      "Summary": "<p sourcefile=\"api/NRules.AgendaFilters.AgendaContext.yml\" sourcestartlinenumber=\"1\">Context associated with the agenda operation.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -48,7 +61,11 @@
           "relative_path": "api/NRules.AgendaFilters.IAgendaFilter.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.AgendaFilters.IAgendaFilter",
+      "Summary": "<p sourcefile=\"api/NRules.AgendaFilters.IAgendaFilter.yml\" sourcestartlinenumber=\"1\">Base interface for agenda filters.\nAgenda filters are applied to rule matches (activations) before they are added to the agenda.\nIf activation does not pass all the filters, it is not added to the agenda, and so the rule will not fire.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -58,7 +75,11 @@
           "relative_path": "api/NRules.AgendaFilters.IStatefulAgendaFilter.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.AgendaFilters.IStatefulAgendaFilter",
+      "Summary": "<p sourcefile=\"api/NRules.AgendaFilters.IStatefulAgendaFilter.yml\" sourcestartlinenumber=\"1\">Base interface for stateful agenda filters that store some state related to\nthe activations and need to update that state during the activation lifecycle.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -68,7 +89,11 @@
           "relative_path": "api/NRules.AgendaFilters.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.AgendaFilters",
+      "Summary": "\n<p sourcefile=\"apidoc/NRules.AgendaFilters.md\" sourcestartlinenumber=\"5\">Contains types that implement filtering of matched rules as part of rules engine execution.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -78,7 +103,11 @@
           "relative_path": "api/NRules.Aggregators.AggregateExpressionExtensions.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Aggregators.AggregateExpressionExtensions",
+      "Summary": "<p sourcefile=\"api/NRules.Aggregators.AggregateExpressionExtensions.yml\" sourcestartlinenumber=\"1\">Extension methods used for working with collections of aggregate expressions.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -88,7 +117,11 @@
           "relative_path": "api/NRules.Aggregators.AggregationAction.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Aggregators.AggregationAction",
+      "Summary": "<p sourcefile=\"api/NRules.Aggregators.AggregationAction.yml\" sourcestartlinenumber=\"1\">Action that aggregation performed on the aggregate, based on added/modified/removed facts.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -98,7 +131,11 @@
           "relative_path": "api/NRules.Aggregators.AggregationContext.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Aggregators.AggregationContext",
+      "Summary": "<p sourcefile=\"api/NRules.Aggregators.AggregationContext.yml\" sourcestartlinenumber=\"1\">Context associated with the aggregation operation.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -108,7 +145,11 @@
           "relative_path": "api/NRules.Aggregators.AggregationResult.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Aggregators.AggregationResult",
+      "Summary": "<p sourcefile=\"api/NRules.Aggregators.AggregationResult.yml\" sourcestartlinenumber=\"1\">Result of the aggregation.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -118,7 +159,11 @@
           "relative_path": "api/NRules.Aggregators.AggregatorRegistry.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Aggregators.AggregatorRegistry",
+      "Summary": "<p sourcefile=\"api/NRules.Aggregators.AggregatorRegistry.yml\" sourcestartlinenumber=\"1\">Registry of custom aggregator factories.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -128,7 +173,11 @@
           "relative_path": "api/NRules.Aggregators.IAggregateExpression.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Aggregators.IAggregateExpression",
+      "Summary": "<p sourcefile=\"api/NRules.Aggregators.IAggregateExpression.yml\" sourcestartlinenumber=\"1\">Expression used by an aggregator, compiled to an executable form.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -138,7 +187,11 @@
           "relative_path": "api/NRules.Aggregators.IAggregator.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Aggregators.IAggregator",
+      "Summary": "<p sourcefile=\"api/NRules.Aggregators.IAggregator.yml\" sourcestartlinenumber=\"1\">Base interface for fact aggregators.\nAn aggregator is a stateful element of the rules engine, that receives matching facts of a particular kind,\nand can combine them into a synthetic fact, that is then used by the downstream logic in the rule.\nAggregator also receives updates and removals for the matching facts, so that it can keep the corresponding\naggregate facts in sync.\nAn aggregator must be supplemented by a corresponding implementation of <xref href=\"NRules.Aggregators.IAggregatorFactory\" data-throw-if-not-resolved=\"false\"></xref> that\nknows how to create new instances of the aggregator.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -148,7 +201,11 @@
           "relative_path": "api/NRules.Aggregators.IAggregatorFactory.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Aggregators.IAggregatorFactory",
+      "Summary": "<p sourcefile=\"api/NRules.Aggregators.IAggregatorFactory.yml\" sourcestartlinenumber=\"1\">Base interface for aggregator factories.\nAggregator factory constructs new instances of <xref href=\"NRules.Aggregators.IAggregator\" data-throw-if-not-resolved=\"false\"></xref> of a given type, so that they\ncan accumulate aggregation results.\nAn <code>IAggregatorFactory</code> type must either be registered in <xref href=\"NRules.RuleCompiler.AggregatorRegistry\" data-throw-if-not-resolved=\"false\"></xref>,\nor provided in the canonical rule model via <xref href=\"NRules.RuleModel.AggregateElement.CustomFactoryType\" data-throw-if-not-resolved=\"false\"></xref>. If both are\nprovided, the aggregator factory at the <xref href=\"NRules.RuleModel.AggregateElement\" data-throw-if-not-resolved=\"false\"></xref> level takes precedence.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -158,7 +215,11 @@
           "relative_path": "api/NRules.Aggregators.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Aggregators",
+      "Summary": "\n<p sourcefile=\"apidoc/NRules.Aggregators.md\" sourcestartlinenumber=\"5\">Contains types that implement aggregation of facts as part of rules engine execution.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -168,7 +229,11 @@
           "relative_path": "api/NRules.BatchOptions.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.BatchOptions",
+      "Summary": "<p sourcefile=\"api/NRules.BatchOptions.yml\" sourcestartlinenumber=\"1\">Defines how batch insert/update/retract of facts behaves.\nAny fact that already exists in the session during insert is considered failed.\nSimilarly, a fact that does not exist in the session during update or retract is also considered failed.\nBy default, any failed fact in a batch operation fails the whole operation, and no facts are propagated.\nThis behavior can be changed using <code>BatchOptions</code>.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -178,7 +243,11 @@
           "relative_path": "api/NRules.Diagnostics.AgendaEventArgs.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.AgendaEventArgs",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.AgendaEventArgs.yml\" sourcestartlinenumber=\"1\">Information related to agenda events.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -188,7 +257,11 @@
           "relative_path": "api/NRules.Diagnostics.AgendaExpressionErrorEventArgs.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.AgendaExpressionErrorEventArgs",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.AgendaExpressionErrorEventArgs.yml\" sourcestartlinenumber=\"1\">Information related to error events raised during agenda expression evaluation.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -198,7 +271,11 @@
           "relative_path": "api/NRules.Diagnostics.AgendaExpressionEventArgs.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.AgendaExpressionEventArgs",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.AgendaExpressionEventArgs.yml\" sourcestartlinenumber=\"1\">Information related to events raised during agenda expression evaluation.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -208,7 +285,11 @@
           "relative_path": "api/NRules.Diagnostics.Dgml.DgmlWriter.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.Dgml.DgmlWriter",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.Dgml.DgmlWriter.yml\" sourcestartlinenumber=\"1\">Creates a <a href=\"https://en.wikipedia.org/wiki/DGML\">DGML</a> document writer\nthat can be used to serialize a Rete graph for a given rules session into XML.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -218,7 +299,11 @@
           "relative_path": "api/NRules.Diagnostics.Dgml.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.Dgml",
+      "Summary": "\n<p sourcefile=\"apidoc/NRules.Diagnostics.Dgml.md\" sourcestartlinenumber=\"5\">Contains types that enable exporting rete network diagnostics as a DGML document.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -228,7 +313,11 @@
           "relative_path": "api/NRules.Diagnostics.ExpressionEventArgs.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.ExpressionEventArgs",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.ExpressionEventArgs.yml\" sourcestartlinenumber=\"1\">Information related to expression evaluation events.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -238,7 +327,11 @@
           "relative_path": "api/NRules.Diagnostics.IEventProvider.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.IEventProvider",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.IEventProvider.yml\" sourcestartlinenumber=\"1\">Provider of rules session events.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -248,7 +341,11 @@
           "relative_path": "api/NRules.Diagnostics.IMetricsProvider.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.IMetricsProvider",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.IMetricsProvider.yml\" sourcestartlinenumber=\"1\">Provides access to performance metrics associated with individual nodes\nin the Rete network used to execute the rules.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -258,7 +355,11 @@
           "relative_path": "api/NRules.Diagnostics.INodeMetrics.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.INodeMetrics",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.INodeMetrics.yml\" sourcestartlinenumber=\"1\">Performance metrics associated with a given node in the Rete network.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -268,7 +369,11 @@
           "relative_path": "api/NRules.Diagnostics.IRecoverableError.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.IRecoverableError",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.IRecoverableError.yml\" sourcestartlinenumber=\"1\">Error event that can be handled by the consumer.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -278,7 +383,11 @@
           "relative_path": "api/NRules.Diagnostics.ISessionSchemaProvider.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.ISessionSchemaProvider",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.ISessionSchemaProvider.yml\" sourcestartlinenumber=\"1\">Provides the rules schema in a form of a Rete network graph, for diagnostics.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -288,7 +397,11 @@
           "relative_path": "api/NRules.Diagnostics.LhsExpressionErrorEventArgs.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.LhsExpressionErrorEventArgs",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.LhsExpressionErrorEventArgs.yml\" sourcestartlinenumber=\"1\">Information related to error events raised during left-hand side expression evaluation.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -298,7 +411,11 @@
           "relative_path": "api/NRules.Diagnostics.LhsExpressionEventArgs.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.LhsExpressionEventArgs",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.LhsExpressionEventArgs.yml\" sourcestartlinenumber=\"1\">Information related to events raised during left-hand side expression evaluation.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -308,7 +425,11 @@
           "relative_path": "api/NRules.Diagnostics.NodeType.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.NodeType",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.NodeType.yml\" sourcestartlinenumber=\"1\">Types of nodes in the Rete network.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -318,7 +439,11 @@
           "relative_path": "api/NRules.Diagnostics.ReteGraph.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.ReteGraph",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.ReteGraph.yml\" sourcestartlinenumber=\"1\">Rete network graph that corresponds to the compiled rules.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -328,7 +453,11 @@
           "relative_path": "api/NRules.Diagnostics.ReteLink.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.ReteLink",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.ReteLink.yml\" sourcestartlinenumber=\"1\">Link between nodes in the rete network graph.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -338,7 +467,11 @@
           "relative_path": "api/NRules.Diagnostics.ReteNode.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.ReteNode",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.ReteNode.yml\" sourcestartlinenumber=\"1\">Node in the Rete network graph.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -348,7 +481,11 @@
           "relative_path": "api/NRules.Diagnostics.RhsExpressionErrorEventArgs.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.RhsExpressionErrorEventArgs",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.RhsExpressionErrorEventArgs.yml\" sourcestartlinenumber=\"1\">Information related to error events raised during right-hand side expression evaluation.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -358,7 +495,11 @@
           "relative_path": "api/NRules.Diagnostics.RhsExpressionEventArgs.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.RhsExpressionEventArgs",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.RhsExpressionEventArgs.yml\" sourcestartlinenumber=\"1\">Information related to events raised during right-hand side expression evaluation.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -368,7 +509,11 @@
           "relative_path": "api/NRules.Diagnostics.WorkingMemoryEventArgs.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics.WorkingMemoryEventArgs",
+      "Summary": "<p sourcefile=\"api/NRules.Diagnostics.WorkingMemoryEventArgs.yml\" sourcestartlinenumber=\"1\">Information related to working memory events.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -378,7 +523,11 @@
           "relative_path": "api/NRules.Diagnostics.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Diagnostics",
+      "Summary": "\n<p sourcefile=\"apidoc/NRules.Diagnostics.md\" sourcestartlinenumber=\"5\">Contains types that facilitate troubleshooting and monitoring of the rules engine execution.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -388,7 +537,11 @@
           "relative_path": "api/NRules.Extensibility.IActionInterceptor.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Extensibility.IActionInterceptor",
+      "Summary": "<p sourcefile=\"api/NRules.Extensibility.IActionInterceptor.yml\" sourcestartlinenumber=\"1\">Extension point for rule actions interception.\nAn instance of <code>IActionInterceptor</code> can be assigned to <xref href=\"NRules.ISessionFactory.ActionInterceptor\" data-throw-if-not-resolved=\"false\"></xref> or\n<xref href=\"NRules.ISession.ActionInterceptor\" data-throw-if-not-resolved=\"false\"></xref>, so that invocation of all rule actions is delegated to the interceptor.\nThe interceptor is free to add pre- or post-processing to action invocations, error handling, or decide not to invoke\nthe actions.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -398,7 +551,11 @@
           "relative_path": "api/NRules.Extensibility.IActionInvocation.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Extensibility.IActionInvocation",
+      "Summary": "<p sourcefile=\"api/NRules.Extensibility.IActionInvocation.yml\" sourcestartlinenumber=\"1\">Represents invocation of the proxied rule action.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -408,7 +565,11 @@
           "relative_path": "api/NRules.Extensibility.IDependencyResolver.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Extensibility.IDependencyResolver",
+      "Summary": "<p sourcefile=\"api/NRules.Extensibility.IDependencyResolver.yml\" sourcestartlinenumber=\"1\">Defines a mechanism to resolve rule dependencies at runtime.\nAn instance of <code>IDependencyResolver</code> can be assigned to <xref href=\"NRules.ISessionFactory.DependencyResolver\" data-throw-if-not-resolved=\"false\"></xref> or\n<xref href=\"NRules.ISession.DependencyResolver\" data-throw-if-not-resolved=\"false\"></xref>, so that all requests for rule dependencies resolution are fulfilled by that resolver.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -418,7 +579,11 @@
           "relative_path": "api/NRules.Extensibility.IExpressionCompiler.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Extensibility.IExpressionCompiler",
+      "Summary": "<p sourcefile=\"api/NRules.Extensibility.IExpressionCompiler.yml\" sourcestartlinenumber=\"1\">Compiles expressions used in rules conditions and actions in a form of expression trees\ninto executable delegates.\nThe default implementation uses built-in .NET expression compiler.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -428,7 +593,11 @@
           "relative_path": "api/NRules.Extensibility.IResolutionContext.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Extensibility.IResolutionContext",
+      "Summary": "<p sourcefile=\"api/NRules.Extensibility.IResolutionContext.yml\" sourcestartlinenumber=\"1\">Context for dependency resolution.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -438,7 +607,11 @@
           "relative_path": "api/NRules.Extensibility.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Extensibility",
+      "Summary": "\n<p sourcefile=\"apidoc/NRules.Extensibility.md\" sourcestartlinenumber=\"5\">Contains types that enable extensibility of the rules engine.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -448,7 +621,11 @@
           "relative_path": "api/NRules.FactIdentityComparerRegistry.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.FactIdentityComparerRegistry",
+      "Summary": "<p sourcefile=\"api/NRules.FactIdentityComparerRegistry.yml\" sourcestartlinenumber=\"1\">Registry of custom equality comparers for specific fact types used by\n<xref href=\"NRules.IFactIdentityComparer\" data-throw-if-not-resolved=\"false\"></xref> when managing facts in the rules session.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -458,7 +635,11 @@
           "relative_path": "api/NRules.Fluent.DefaultRuleActivator.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.DefaultRuleActivator",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.DefaultRuleActivator.yml\" sourcestartlinenumber=\"1\">Default rule activator that uses reflection to instantiate rules.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -468,7 +649,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.ContextExtensions.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl.ContextExtensions",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.Dsl.ContextExtensions.yml\" sourcestartlinenumber=\"1\">Extension methods on <xref href=\"NRules.RuleModel.IContext\" data-throw-if-not-resolved=\"false\"></xref> to simplify working with the rules engine\nfrom the rule actions.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -478,7 +663,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.DescriptionAttribute.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl.DescriptionAttribute",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.Dsl.DescriptionAttribute.yml\" sourcestartlinenumber=\"1\">Sets rule's description.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -488,7 +677,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.ICollectQuery-1.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl.ICollectQuery<TSource>",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.Dsl.ICollectQuery-1.yml\" sourcestartlinenumber=\"1\">Intermediate query chain element used for Collect modifiers.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -498,7 +691,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.IDependencyExpression.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl.IDependencyExpression",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.Dsl.IDependencyExpression.yml\" sourcestartlinenumber=\"1\">Rule's dependencies expression builder.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -508,7 +705,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.IFilterExpression.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl.IFilterExpression",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.Dsl.IFilterExpression.yml\" sourcestartlinenumber=\"1\">Rule's filters expression builder.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -518,7 +719,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.ILeftHandSideExpression.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl.ILeftHandSideExpression",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.Dsl.ILeftHandSideExpression.yml\" sourcestartlinenumber=\"1\">Rule's left-hand side (conditions) expression builder.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -528,7 +733,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.IOrderedQuery-1.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl.IOrderedQuery<TSource>",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.Dsl.IOrderedQuery-1.yml\" sourcestartlinenumber=\"1\">Intermediate query chain element used for OrderBy modifiers.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -538,7 +747,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.IQuery-1.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl.IQuery<TSource>",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.Dsl.IQuery-1.yml\" sourcestartlinenumber=\"1\">Intermediate query chain element.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -548,7 +761,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.IQuery.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl.IQuery",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.Dsl.IQuery.yml\" sourcestartlinenumber=\"1\">Root of the query method chain.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -558,7 +775,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.IQueryBuilder.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl.IQueryBuilder",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.Dsl.IQueryBuilder.yml\" sourcestartlinenumber=\"1\">Internal builder for queries.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -568,7 +789,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.IRightHandSideExpression.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl.IRightHandSideExpression",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.Dsl.IRightHandSideExpression.yml\" sourcestartlinenumber=\"1\">Rule's right-hand side (actions) expression builder.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -578,7 +803,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.NameAttribute.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl.NameAttribute",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.Dsl.NameAttribute.yml\" sourcestartlinenumber=\"1\">Sets rule's name.\nName set via the attribute overrides the default name, which is the fully qualified class name.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -588,7 +817,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.PriorityAttribute.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl.PriorityAttribute",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.Dsl.PriorityAttribute.yml\" sourcestartlinenumber=\"1\">Sets rule's priority.\nIf multiple rules get activated at the same time, rules with higher priority get executed first.\nPriority value can be positive, negative or zero.\nDefault priority is zero.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -598,7 +831,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.QueryExpression-1.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl.QueryExpression<TSource>",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.Dsl.QueryExpression-1.yml\" sourcestartlinenumber=\"1\">Expression builder for queries.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -608,7 +845,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.QueryExtensions.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl.QueryExtensions",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.Dsl.QueryExtensions.yml\" sourcestartlinenumber=\"1\">Extension methods to build queries using the fluent DSL.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -618,7 +859,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.RepeatabilityAttribute.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl.RepeatabilityAttribute",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.Dsl.RepeatabilityAttribute.yml\" sourcestartlinenumber=\"1\">Sets rule's repeatability, that is, how it behaves when it is activated with the same set of facts multiple times,\nwhich is important for recursion control. By default rules are <xref href=\"NRules.RuleModel.RuleRepeatability.Repeatable\" data-throw-if-not-resolved=\"false\"></xref>,\nwhich means a rule will fire every time it is activated with the same set of facts.\nIf repeatability is set to <xref href=\"NRules.RuleModel.RuleRepeatability.NonRepeatable\" data-throw-if-not-resolved=\"false\"></xref> then the rule will not fire with the same combination of facts,\nunless that combination was previously deactivated (i.e. through retraction).</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -628,7 +873,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.Rule.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl.Rule",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.Dsl.Rule.yml\" sourcestartlinenumber=\"1\">Base class for inline rule definitions.\nTo create a rule using internal DSL, create a class that inherits from <code>NRules.Fluent.Dsl.Rule</code>\nand override <xref href=\"NRules.Fluent.Dsl.Rule.Define\" data-throw-if-not-resolved=\"false\"></xref> method.\nUse <xref href=\"NRules.Fluent.Dsl.Rule.When\" data-throw-if-not-resolved=\"false\"></xref> and <xref href=\"NRules.Fluent.Dsl.Rule.Then\" data-throw-if-not-resolved=\"false\"></xref> methods to define rule's conditions and actions correspondingly.\nA rule can also be decorated with attributes to add relevant metadata:\n<xref href=\"NRules.Fluent.Dsl.NameAttribute\" data-throw-if-not-resolved=\"false\"></xref>, <xref href=\"NRules.Fluent.Dsl.DescriptionAttribute\" data-throw-if-not-resolved=\"false\"></xref>, <xref href=\"NRules.Fluent.Dsl.TagAttribute\" data-throw-if-not-resolved=\"false\"></xref>,\n<xref href=\"NRules.Fluent.Dsl.PriorityAttribute\" data-throw-if-not-resolved=\"false\"></xref>, <xref href=\"NRules.Fluent.Dsl.RepeatabilityAttribute\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -638,7 +887,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.TagAttribute.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl.TagAttribute",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.Dsl.TagAttribute.yml\" sourcestartlinenumber=\"1\">Adds a tag to rule's metadata.\nA rule class can have multiple tag attributes, and also inherits tag attributes from its parent classes.\nTags can be used to filter rules when loading them through fluent load specification.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -648,7 +901,11 @@
           "relative_path": "api/NRules.Fluent.Dsl.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.Dsl",
+      "Summary": "\n<p sourcefile=\"apidoc/NRules.Fluent.Dsl.md\" sourcestartlinenumber=\"5\">Contains types that allow specifying rules using internal DSL in C#.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -658,7 +915,11 @@
           "relative_path": "api/NRules.Fluent.IRuleActivator.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.IRuleActivator",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.IRuleActivator.yml\" sourcestartlinenumber=\"1\">Rule activator that instantiates rules based on the CLR types.\nDefault activator uses reflection activator.\nAn instance of <code>IRuleActivator</code> can be assigned to <xref href=\"NRules.Fluent.RuleRepository.Activator\" data-throw-if-not-resolved=\"false\"></xref>,\nso that all rule instantiation requests are delegated to the rule activator.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -668,7 +929,11 @@
           "relative_path": "api/NRules.Fluent.IRuleLoadSpec.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.IRuleLoadSpec",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.IRuleLoadSpec.yml\" sourcestartlinenumber=\"1\">Fluent specification to load rule definitions via reflection.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -678,7 +943,11 @@
           "relative_path": "api/NRules.Fluent.IRuleMetadata.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.IRuleMetadata",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.IRuleMetadata.yml\" sourcestartlinenumber=\"1\">Metadata associated with a rule defined using internal DSL.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -688,7 +957,11 @@
           "relative_path": "api/NRules.Fluent.IRuleTypeScanner.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.IRuleTypeScanner",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.IRuleTypeScanner.yml\" sourcestartlinenumber=\"1\">Assembly scanner that finds fluent rule classes.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -698,7 +971,11 @@
           "relative_path": "api/NRules.Fluent.RuleActivationException.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.RuleActivationException",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.RuleActivationException.yml\" sourcestartlinenumber=\"1\">Represents errors that occur when instantiating rule classes.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -708,7 +985,11 @@
           "relative_path": "api/NRules.Fluent.RuleDefinitionException.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.RuleDefinitionException",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.RuleDefinitionException.yml\" sourcestartlinenumber=\"1\">Represents errors that occur while building rule definition using fluent DSL.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -718,7 +999,11 @@
           "relative_path": "api/NRules.Fluent.RuleDefinitionFactory.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.RuleDefinitionFactory",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.RuleDefinitionFactory.yml\" sourcestartlinenumber=\"1\">Creates instances of <xref href=\"NRules.RuleModel.IRuleDefinition\" data-throw-if-not-resolved=\"false\"></xref> from the fluent DSL <xref href=\"NRules.Fluent.Dsl.Rule\" data-throw-if-not-resolved=\"false\"></xref> instances.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -728,7 +1013,11 @@
           "relative_path": "api/NRules.Fluent.RuleMetadata.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.RuleMetadata",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.RuleMetadata.yml\" sourcestartlinenumber=\"1\">Metadata associated with a rule defined using internal DSL.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -738,7 +1027,11 @@
           "relative_path": "api/NRules.Fluent.RuleMetadataExtensions.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.RuleMetadataExtensions",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.RuleMetadataExtensions.yml\" sourcestartlinenumber=\"1\">Extension methods on <xref href=\"NRules.Fluent.IRuleMetadata\" data-throw-if-not-resolved=\"false\"></xref> to simplify rule metadata access.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -748,7 +1041,11 @@
           "relative_path": "api/NRules.Fluent.RuleProperties.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.RuleProperties",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.RuleProperties.yml\" sourcestartlinenumber=\"1\">Rule property names.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -758,7 +1055,11 @@
           "relative_path": "api/NRules.Fluent.RuleRepository.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.RuleRepository",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.RuleRepository.yml\" sourcestartlinenumber=\"1\">Rules repository based on the rules defined inline using internal DSL.\nUse <xref href=\"NRules.Fluent.RuleRepository.Load(System.Action%7bNRules.Fluent.IRuleLoadSpec%7d)\" data-throw-if-not-resolved=\"false\"></xref> method to fluently load rules into the repository.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -768,7 +1069,11 @@
           "relative_path": "api/NRules.Fluent.RuleTypeScanner.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent.RuleTypeScanner",
+      "Summary": "<p sourcefile=\"api/NRules.Fluent.RuleTypeScanner.yml\" sourcestartlinenumber=\"1\">Assembly scanner that finds fluent rule classes.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -778,7 +1083,11 @@
           "relative_path": "api/NRules.Fluent.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Fluent",
+      "Summary": "\n<p sourcefile=\"apidoc/NRules.Fluent.md\" sourcestartlinenumber=\"5\">Contains types that allow loading internal DSL rules via reflection.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -788,7 +1097,11 @@
           "relative_path": "api/NRules.IAgenda.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.IAgenda",
+      "Summary": "<p sourcefile=\"api/NRules.IAgenda.yml\" sourcestartlinenumber=\"1\">Agenda stores matches between rules and facts. These matches are called activations.\nMultiple activations are ordered according to the conflict resolution strategy.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -798,7 +1111,11 @@
           "relative_path": "api/NRules.IFactIdentityComparer.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.IFactIdentityComparer",
+      "Summary": "<p sourcefile=\"api/NRules.IFactIdentityComparer.yml\" sourcestartlinenumber=\"1\">Equality comparer used to compare fact identity, when inserting, updating, removing\nfacts within the rules session.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -808,7 +1125,11 @@
           "relative_path": "api/NRules.IFactResult.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.IFactResult",
+      "Summary": "<p sourcefile=\"api/NRules.IFactResult.yml\" sourcestartlinenumber=\"1\">Result of an operation on a set of facts.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -818,7 +1139,11 @@
           "relative_path": "api/NRules.ILinkedFactSet.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.ILinkedFactSet",
+      "Summary": "<p sourcefile=\"api/NRules.ILinkedFactSet.yml\" sourcestartlinenumber=\"1\">Collection of linked facts propagated as a set.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -828,7 +1153,11 @@
           "relative_path": "api/NRules.ILinkedFactSource.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.ILinkedFactSource",
+      "Summary": "<p sourcefile=\"api/NRules.ILinkedFactSource.yml\" sourcestartlinenumber=\"1\">Fact source for linked facts.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -838,7 +1167,11 @@
           "relative_path": "api/NRules.ISession.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.ISession",
+      "Summary": "<p sourcefile=\"api/NRules.ISession.yml\" sourcestartlinenumber=\"1\">Represents a rules engine session. Created by <xref href=\"NRules.ISessionFactory\" data-throw-if-not-resolved=\"false\"></xref>.\nEach session has its own working memory, and exposes operations that\nmanipulate facts in it, as well as fire matching rules.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -848,7 +1181,11 @@
           "relative_path": "api/NRules.ISessionFactory.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.ISessionFactory",
+      "Summary": "<p sourcefile=\"api/NRules.ISessionFactory.yml\" sourcestartlinenumber=\"1\">Represents compiled production rules that can be used to create rules sessions.\nCreated by <xref href=\"NRules.RuleCompiler\" data-throw-if-not-resolved=\"false\"></xref> by compiling rule model into an executable form.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -858,7 +1195,11 @@
           "relative_path": "api/NRules.Integration.Autofac.AutofacDependencyResolver.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Integration.Autofac.AutofacDependencyResolver",
+      "Summary": "<p sourcefile=\"api/NRules.Integration.Autofac.AutofacDependencyResolver.yml\" sourcestartlinenumber=\"1\">Dependency resolver that uses Autofac DI container.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -868,7 +1209,11 @@
           "relative_path": "api/NRules.Integration.Autofac.AutofacRuleActivator.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Integration.Autofac.AutofacRuleActivator",
+      "Summary": "<p sourcefile=\"api/NRules.Integration.Autofac.AutofacRuleActivator.yml\" sourcestartlinenumber=\"1\">Rule activator that uses Autofac DI container.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -878,7 +1223,11 @@
           "relative_path": "api/NRules.Integration.Autofac.RegistrationExtensions.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Integration.Autofac.RegistrationExtensions",
+      "Summary": "<p sourcefile=\"api/NRules.Integration.Autofac.RegistrationExtensions.yml\" sourcestartlinenumber=\"1\">Extension methods on <xref href=\"Autofac.ContainerBuilder\" data-throw-if-not-resolved=\"false\"></xref> to register NRules components with Autofac container.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -888,7 +1237,11 @@
           "relative_path": "api/NRules.Integration.Autofac.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Integration.Autofac",
+      "Summary": "\n<p sourcefile=\"apidoc/NRules.Integration.Autofac.md\" sourcestartlinenumber=\"5\">Contains types that implement integration with the Autofac IoC container.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -898,7 +1251,11 @@
           "relative_path": "api/NRules.Integration.DependencyInjection.DependencyResolver.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Integration.DependencyInjection.DependencyResolver",
+      "Summary": "<p sourcefile=\"api/NRules.Integration.DependencyInjection.DependencyResolver.yml\" sourcestartlinenumber=\"1\">Dependency resolver that uses .NET DI container.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -908,7 +1265,11 @@
           "relative_path": "api/NRules.Integration.DependencyInjection.RuleActivator.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Integration.DependencyInjection.RuleActivator",
+      "Summary": "<p sourcefile=\"api/NRules.Integration.DependencyInjection.RuleActivator.yml\" sourcestartlinenumber=\"1\">Rule activator that uses .NET DI container.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -918,7 +1279,11 @@
           "relative_path": "api/NRules.Integration.DependencyInjection.ServiceCollectionExtensions.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Integration.DependencyInjection.ServiceCollectionExtensions",
+      "Summary": "<p sourcefile=\"api/NRules.Integration.DependencyInjection.ServiceCollectionExtensions.yml\" sourcestartlinenumber=\"1\">Extension methods on <xref href=\"Microsoft.Extensions.DependencyInjection.IServiceCollection\" data-throw-if-not-resolved=\"false\"></xref> to register the necessary rules engine services and types.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -928,7 +1293,11 @@
           "relative_path": "api/NRules.Integration.DependencyInjection.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Integration.DependencyInjection",
+      "Summary": "\n<p sourcefile=\"apidoc/NRules.Integration.DependencyInjection.md\" sourcestartlinenumber=\"5\">Contains types that implement integration with the .NET built-in IoC container.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -938,7 +1307,11 @@
           "relative_path": "api/NRules.Integration.SimpleInjector.RegistrationExtensions.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Integration.SimpleInjector.RegistrationExtensions",
+      "Summary": "<p sourcefile=\"api/NRules.Integration.SimpleInjector.RegistrationExtensions.yml\" sourcestartlinenumber=\"1\">Extension methods on <xref href=\"SimpleInjector.Container\" data-throw-if-not-resolved=\"false\"></xref> to register NRules components with SimpleInjector container.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -948,7 +1321,11 @@
           "relative_path": "api/NRules.Integration.SimpleInjector.SimpleInjectorDependencyResolver.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Integration.SimpleInjector.SimpleInjectorDependencyResolver",
+      "Summary": "<p sourcefile=\"api/NRules.Integration.SimpleInjector.SimpleInjectorDependencyResolver.yml\" sourcestartlinenumber=\"1\">The NRules Dependency resolver with SimpleInjector as backing DI Container.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -958,7 +1335,11 @@
           "relative_path": "api/NRules.Integration.SimpleInjector.SimpleInjectorRuleActivator.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Integration.SimpleInjector.SimpleInjectorRuleActivator",
+      "Summary": "<p sourcefile=\"api/NRules.Integration.SimpleInjector.SimpleInjectorRuleActivator.yml\" sourcestartlinenumber=\"1\">Rule activator that uses SimpleInjector DI container.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -968,7 +1349,11 @@
           "relative_path": "api/NRules.Integration.SimpleInjector.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Integration.SimpleInjector",
+      "Summary": "\n<p sourcefile=\"apidoc/NRules.Integration.SimpleInjector.md\" sourcestartlinenumber=\"5\">Contains types that implement integration with the Simple Injector DI container.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -978,7 +1363,11 @@
           "relative_path": "api/NRules.Json.ITypeResolver.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Json.ITypeResolver",
+      "Summary": "<p sourcefile=\"api/NRules.Json.ITypeResolver.yml\" sourcestartlinenumber=\"1\">Defines the methods that enable conversion of CLR types to type names\nand type names to CLR types for the purpose of JSON serialization.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -988,7 +1377,11 @@
           "relative_path": "api/NRules.Json.RuleSerializer.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Json.RuleSerializer",
+      "Summary": "<p sourcefile=\"api/NRules.Json.RuleSerializer.yml\" sourcestartlinenumber=\"1\">Provides functionality to serialize rules to JSON and deserialize JSON into rules.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -998,7 +1391,11 @@
           "relative_path": "api/NRules.Json.TypeResolver.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Json.TypeResolver",
+      "Summary": "<p sourcefile=\"api/NRules.Json.TypeResolver.yml\" sourcestartlinenumber=\"1\">Default <xref href=\"NRules.Json.ITypeResolver\" data-throw-if-not-resolved=\"false\"></xref> that uses assembly-qualified type names\nand supports type aliases.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1008,7 +1405,11 @@
           "relative_path": "api/NRules.Json.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Json",
+      "Summary": "\n<p sourcefile=\"apidoc/NRules.Json.md\" sourcestartlinenumber=\"5\">Contains types that implement serialization of rule definitions to/from JSON.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1018,7 +1419,11 @@
           "relative_path": "api/NRules.LinkedFactAction.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.LinkedFactAction",
+      "Summary": "<p sourcefile=\"api/NRules.LinkedFactAction.yml\" sourcestartlinenumber=\"1\">Action taken on the linked fact.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1028,7 +1433,11 @@
           "relative_path": "api/NRules.RuleCompilationException.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleCompilationException",
+      "Summary": "<p sourcefile=\"api/NRules.RuleCompilationException.yml\" sourcestartlinenumber=\"1\">Represents errors that occur while compiling a rule.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1038,7 +1447,11 @@
           "relative_path": "api/NRules.RuleCompiler.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleCompiler",
+      "Summary": "<p sourcefile=\"api/NRules.RuleCompiler.yml\" sourcestartlinenumber=\"1\">Compiles rules in a canonical rule model form into an executable representation.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1048,7 +1461,11 @@
           "relative_path": "api/NRules.RuleCompilerOptions.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleCompilerOptions",
+      "Summary": "<p sourcefile=\"api/NRules.RuleCompilerOptions.yml\" sourcestartlinenumber=\"1\">Provides options to alter default behavior of <xref href=\"NRules.RuleCompiler\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1058,7 +1475,11 @@
           "relative_path": "api/NRules.RuleCompilerUnsupportedExpressionsHandling.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleCompilerUnsupportedExpressionsHandling",
+      "Summary": "<p sourcefile=\"api/NRules.RuleCompilerUnsupportedExpressionsHandling.yml\" sourcestartlinenumber=\"1\">Defines different modes of handling of unsupported types of lambda expressions\nwhen the compiler is comparing them for the purpose of node sharing in the Rete graph.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1068,7 +1489,11 @@
           "relative_path": "api/NRules.RuleExecutionException.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleExecutionException",
+      "Summary": "<p sourcefile=\"api/NRules.RuleExecutionException.yml\" sourcestartlinenumber=\"1\">Represents errors that occur during rules execution.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1078,7 +1503,11 @@
           "relative_path": "api/NRules.RuleExpressionEvaluationException.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleExpressionEvaluationException",
+      "Summary": "<p sourcefile=\"api/NRules.RuleExpressionEvaluationException.yml\" sourcestartlinenumber=\"1\">Represents errors that occur while evaluating expressions as part of rules execution.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1088,7 +1517,11 @@
           "relative_path": "api/NRules.RuleLhsExpressionEvaluationException.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleLhsExpressionEvaluationException",
+      "Summary": "<p sourcefile=\"api/NRules.RuleLhsExpressionEvaluationException.yml\" sourcestartlinenumber=\"1\">Represents errors that occur while evaluating rule left-hand side expression.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1098,7 +1531,11 @@
           "relative_path": "api/NRules.RuleModel.ActionElement.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.ActionElement",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.ActionElement.yml\" sourcestartlinenumber=\"1\">Action executed by the engine when the rule fires.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1108,7 +1545,11 @@
           "relative_path": "api/NRules.RuleModel.ActionGroupElement.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.ActionGroupElement",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.ActionGroupElement.yml\" sourcestartlinenumber=\"1\">Rule element that groups actions that run when the rule fires.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1118,7 +1559,11 @@
           "relative_path": "api/NRules.RuleModel.ActionTrigger.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.ActionTrigger",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.ActionTrigger.yml\" sourcestartlinenumber=\"1\">Activation events that trigger the actions.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1128,7 +1573,11 @@
           "relative_path": "api/NRules.RuleModel.AggregateElement.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.AggregateElement",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.AggregateElement.yml\" sourcestartlinenumber=\"1\">Rule element that creates new facts (aggregates) based on matching facts it receives as input.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1138,7 +1587,11 @@
           "relative_path": "api/NRules.RuleModel.AndElement.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.AndElement",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.AndElement.yml\" sourcestartlinenumber=\"1\">Grouping element based on the logical AND condition.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1148,7 +1601,11 @@
           "relative_path": "api/NRules.RuleModel.BindingElement.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.BindingElement",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.BindingElement.yml\" sourcestartlinenumber=\"1\">Rule element that represents results of an expression.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1158,7 +1615,11 @@
           "relative_path": "api/NRules.RuleModel.Builders.ActionGroupBuilder.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.Builders.ActionGroupBuilder",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.Builders.ActionGroupBuilder.yml\" sourcestartlinenumber=\"1\">Builder to compose a group of rule actions.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1168,7 +1629,11 @@
           "relative_path": "api/NRules.RuleModel.Builders.AggregateBuilder.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.Builders.AggregateBuilder",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.Builders.AggregateBuilder.yml\" sourcestartlinenumber=\"1\">Builder to compose an aggregate element.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1178,7 +1643,11 @@
           "relative_path": "api/NRules.RuleModel.Builders.BindingBuilder.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.Builders.BindingBuilder",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.Builders.BindingBuilder.yml\" sourcestartlinenumber=\"1\">Builder to compose a binding expression element.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1188,7 +1657,11 @@
           "relative_path": "api/NRules.RuleModel.Builders.DependencyGroupBuilder.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.Builders.DependencyGroupBuilder",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.Builders.DependencyGroupBuilder.yml\" sourcestartlinenumber=\"1\">Builder to compose a group of rule dependencies.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1198,7 +1671,11 @@
           "relative_path": "api/NRules.RuleModel.Builders.Element.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.Builders.Element",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.Builders.Element.yml\" sourcestartlinenumber=\"1\">Factory class for rule elements.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1208,7 +1685,11 @@
           "relative_path": "api/NRules.RuleModel.Builders.ExistsBuilder.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.Builders.ExistsBuilder",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.Builders.ExistsBuilder.yml\" sourcestartlinenumber=\"1\">Builder to compose an existential element.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1218,7 +1699,11 @@
           "relative_path": "api/NRules.RuleModel.Builders.FilterGroupBuilder.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.Builders.FilterGroupBuilder",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.Builders.FilterGroupBuilder.yml\" sourcestartlinenumber=\"1\">Builder to compose a group of rule match filters.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1228,7 +1713,11 @@
           "relative_path": "api/NRules.RuleModel.Builders.ForAllBuilder.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.Builders.ForAllBuilder",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.Builders.ForAllBuilder.yml\" sourcestartlinenumber=\"1\">Builder to compose a forall element (universal quantifier).</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1238,7 +1727,11 @@
           "relative_path": "api/NRules.RuleModel.Builders.GroupBuilder.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.Builders.GroupBuilder",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.Builders.GroupBuilder.yml\" sourcestartlinenumber=\"1\">Builder to compose a group element.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1248,7 +1741,11 @@
           "relative_path": "api/NRules.RuleModel.Builders.GroupType.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.Builders.GroupType",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.Builders.GroupType.yml\" sourcestartlinenumber=\"1\">Type of group element.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1258,7 +1755,11 @@
           "relative_path": "api/NRules.RuleModel.Builders.NotBuilder.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.Builders.NotBuilder",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.Builders.NotBuilder.yml\" sourcestartlinenumber=\"1\">Builder to compose a negative existential element.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1268,7 +1769,11 @@
           "relative_path": "api/NRules.RuleModel.Builders.PatternBuilder.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.Builders.PatternBuilder",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.Builders.PatternBuilder.yml\" sourcestartlinenumber=\"1\">Builder to compose a rule pattern.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1278,7 +1783,11 @@
           "relative_path": "api/NRules.RuleModel.Builders.RuleBuilder.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.Builders.RuleBuilder",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.Builders.RuleBuilder.yml\" sourcestartlinenumber=\"1\">Builder to compose a rule definition.\nContains methods to specify rule's metadata, as well as create child builders for rule's left-hand side and right-hand side.\nCreates <xref href=\"NRules.RuleModel.IRuleDefinition\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1288,7 +1797,11 @@
           "relative_path": "api/NRules.RuleModel.Builders.RuleElementBuilder.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.Builders.RuleElementBuilder",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.Builders.RuleElementBuilder.yml\" sourcestartlinenumber=\"1\">Base class for rule element builders.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1298,7 +1811,11 @@
           "relative_path": "api/NRules.RuleModel.Builders.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.Builders",
+      "Summary": "\n<p sourcefile=\"apidoc/NRules.RuleModel.Builders.md\" sourcestartlinenumber=\"5\">Contains types that allow building rules at runtime in the canonical model form.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1308,7 +1825,11 @@
           "relative_path": "api/NRules.RuleModel.Context.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.Context",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.Context.yml\" sourcestartlinenumber=\"1\">Empty context for cases where traversal context is not needed.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1318,7 +1839,11 @@
           "relative_path": "api/NRules.RuleModel.Declaration.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.Declaration",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.Declaration.yml\" sourcestartlinenumber=\"1\">Rule element declaration.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1328,7 +1853,11 @@
           "relative_path": "api/NRules.RuleModel.DeclarationExtensions.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.DeclarationExtensions",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.DeclarationExtensions.yml\" sourcestartlinenumber=\"1\">Extension methods to convert between <xref href=\"NRules.RuleModel.Declaration\" data-throw-if-not-resolved=\"false\"></xref> and <xref href=\"System.Linq.Expressions.ParameterExpression\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1338,7 +1867,11 @@
           "relative_path": "api/NRules.RuleModel.DependencyElement.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.DependencyElement",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.DependencyElement.yml\" sourcestartlinenumber=\"1\">Dependency that the rule uses when its actions run.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1348,7 +1881,11 @@
           "relative_path": "api/NRules.RuleModel.DependencyGroupElement.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.DependencyGroupElement",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.DependencyGroupElement.yml\" sourcestartlinenumber=\"1\">Rule element that groups dependencies that the rule uses when its actions runs.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1358,7 +1895,11 @@
           "relative_path": "api/NRules.RuleModel.ElementType.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.ElementType",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.ElementType.yml\" sourcestartlinenumber=\"1\">Describes the element types for the elements of a rule definition.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1368,7 +1909,11 @@
           "relative_path": "api/NRules.RuleModel.ExistsElement.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.ExistsElement",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.ExistsElement.yml\" sourcestartlinenumber=\"1\">Existential quantifier.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1378,7 +1923,11 @@
           "relative_path": "api/NRules.RuleModel.ExpressionCollection.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.ExpressionCollection",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.ExpressionCollection.yml\" sourcestartlinenumber=\"1\">Ordered readonly collection of named expressions.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1388,7 +1937,11 @@
           "relative_path": "api/NRules.RuleModel.ExpressionElement.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.ExpressionElement",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.ExpressionElement.yml\" sourcestartlinenumber=\"1\">Rule element that defines an expression.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1398,7 +1951,11 @@
           "relative_path": "api/NRules.RuleModel.FactSourceType.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.FactSourceType",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.FactSourceType.yml\" sourcestartlinenumber=\"1\">Type of source that produced the fact.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1408,7 +1965,11 @@
           "relative_path": "api/NRules.RuleModel.FilterElement.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.FilterElement",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.FilterElement.yml\" sourcestartlinenumber=\"1\">Filter that determines which rule matches should trigger rule actions.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1418,7 +1979,11 @@
           "relative_path": "api/NRules.RuleModel.FilterGroupElement.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.FilterGroupElement",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.FilterGroupElement.yml\" sourcestartlinenumber=\"1\">Rule element that groups filters that determine which rule matches should trigger rule actions.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1428,7 +1993,11 @@
           "relative_path": "api/NRules.RuleModel.FilterType.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.FilterType",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.FilterType.yml\" sourcestartlinenumber=\"1\">Type of filter applied to rule matches.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1438,7 +2007,11 @@
           "relative_path": "api/NRules.RuleModel.ForAllElement.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.ForAllElement",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.ForAllElement.yml\" sourcestartlinenumber=\"1\">Universal quantifier.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1448,7 +2021,11 @@
           "relative_path": "api/NRules.RuleModel.GroupElement.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.GroupElement",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.GroupElement.yml\" sourcestartlinenumber=\"1\">Grouping element that logically combines the patterns or other grouping elements.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1458,7 +2035,11 @@
           "relative_path": "api/NRules.RuleModel.IContext.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.IContext",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.IContext.yml\" sourcestartlinenumber=\"1\">Rules engine execution context.\nCan be used by rules to interact with the rules engine, i.e. insert, update, retract facts.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1468,7 +2049,11 @@
           "relative_path": "api/NRules.RuleModel.IFact.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.IFact",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.IFact.yml\" sourcestartlinenumber=\"1\">Fact in the engine's working memory.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1478,7 +2063,11 @@
           "relative_path": "api/NRules.RuleModel.IFactMatch.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.IFactMatch",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.IFactMatch.yml\" sourcestartlinenumber=\"1\">Represents a fact matched by a rule.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1488,7 +2077,11 @@
           "relative_path": "api/NRules.RuleModel.IFactSource.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.IFactSource",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.IFactSource.yml\" sourcestartlinenumber=\"1\">Source of the fact, for synthetic facts.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1498,7 +2091,11 @@
           "relative_path": "api/NRules.RuleModel.IIdentityProvider.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.IIdentityProvider",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.IIdentityProvider.yml\" sourcestartlinenumber=\"1\">Interface for facts that provide custom identity.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1508,7 +2105,11 @@
           "relative_path": "api/NRules.RuleModel.IKeyedLookup-2.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.IKeyedLookup<TKey, TElement>",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.IKeyedLookup-2.yml\" sourcestartlinenumber=\"1\">Collection of facts grouped by a key.\nExposes all keys present in the lookup as a <xref href=\"NRules.RuleModel.IKeyedLookup%602.Keys\" data-throw-if-not-resolved=\"false\"></xref> collection.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1518,7 +2119,11 @@
           "relative_path": "api/NRules.RuleModel.IMatch.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.IMatch",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.IMatch.yml\" sourcestartlinenumber=\"1\">Represents a match of all rule's conditions.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1528,7 +2133,11 @@
           "relative_path": "api/NRules.RuleModel.IRuleDefinition.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.IRuleDefinition",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.IRuleDefinition.yml\" sourcestartlinenumber=\"1\">Production rule definition in the canonical rule model.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1538,7 +2147,11 @@
           "relative_path": "api/NRules.RuleModel.IRuleRepository.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.IRuleRepository",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.IRuleRepository.yml\" sourcestartlinenumber=\"1\">In-memory database of production rules arranged into rule sets.\n<xref href=\"NRules.RuleModel.IRuleSet\" data-throw-if-not-resolved=\"false\"></xref></p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1548,7 +2161,11 @@
           "relative_path": "api/NRules.RuleModel.IRuleSet.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.IRuleSet",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.IRuleSet.yml\" sourcestartlinenumber=\"1\">Represents a named set of rules.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1558,7 +2175,11 @@
           "relative_path": "api/NRules.RuleModel.ITuple.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.ITuple",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.ITuple.yml\" sourcestartlinenumber=\"1\">Set of facts matched by the rules engine.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1568,7 +2189,11 @@
           "relative_path": "api/NRules.RuleModel.MatchTrigger.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.MatchTrigger",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.MatchTrigger.yml\" sourcestartlinenumber=\"1\">Event that triggered the match.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1578,7 +2203,11 @@
           "relative_path": "api/NRules.RuleModel.NamedExpressionElement.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.NamedExpressionElement",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.NamedExpressionElement.yml\" sourcestartlinenumber=\"1\">Expression with a name used by an aggregator.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1588,7 +2217,11 @@
           "relative_path": "api/NRules.RuleModel.NotElement.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.NotElement",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.NotElement.yml\" sourcestartlinenumber=\"1\">Negative existential quantifier.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1598,7 +2231,11 @@
           "relative_path": "api/NRules.RuleModel.OrElement.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.OrElement",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.OrElement.yml\" sourcestartlinenumber=\"1\">Grouping element based on the logical OR condition.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1608,7 +2245,11 @@
           "relative_path": "api/NRules.RuleModel.PatternElement.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.PatternElement",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.PatternElement.yml\" sourcestartlinenumber=\"1\">Rule element that represents a pattern that matches facts.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1618,7 +2259,11 @@
           "relative_path": "api/NRules.RuleModel.PropertyMap.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.PropertyMap",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.PropertyMap.yml\" sourcestartlinenumber=\"1\">Readonly map of rule properties.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1628,7 +2273,11 @@
           "relative_path": "api/NRules.RuleModel.RuleElement.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.RuleElement",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.RuleElement.yml\" sourcestartlinenumber=\"1\">Base class for rule elements.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1638,7 +2287,11 @@
           "relative_path": "api/NRules.RuleModel.RuleElementVisitor-1.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.RuleElementVisitor<TContext>",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.RuleElementVisitor-1.yml\" sourcestartlinenumber=\"1\">Visitor to traverse or rewrite rule definition (or its part).</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1648,7 +2301,11 @@
           "relative_path": "api/NRules.RuleModel.RuleProperty.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.RuleProperty",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.RuleProperty.yml\" sourcestartlinenumber=\"1\">Arbitrary value associated with a rule.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1658,7 +2315,11 @@
           "relative_path": "api/NRules.RuleModel.RuleRepeatability.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.RuleRepeatability",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.RuleRepeatability.yml\" sourcestartlinenumber=\"1\">Rule repeatability.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1668,7 +2329,11 @@
           "relative_path": "api/NRules.RuleModel.RuleSet.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.RuleSet",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.RuleSet.yml\" sourcestartlinenumber=\"1\">Default implementation of a rule set.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1678,7 +2343,11 @@
           "relative_path": "api/NRules.RuleModel.RuleSetExtensions.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.RuleSetExtensions",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.RuleSetExtensions.yml\" sourcestartlinenumber=\"1\">Extension methods on <xref href=\"NRules.RuleModel.IRuleSet\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1688,7 +2357,11 @@
           "relative_path": "api/NRules.RuleModel.SortDirection.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel.SortDirection",
+      "Summary": "<p sourcefile=\"api/NRules.RuleModel.SortDirection.yml\" sourcestartlinenumber=\"1\">Order that the sort should be performed in.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1698,7 +2371,11 @@
           "relative_path": "api/NRules.RuleModel.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleModel",
+      "Summary": "\n<p sourcefile=\"apidoc/NRules.RuleModel.md\" sourcestartlinenumber=\"5\">Contains types that represent rules in the canonical model form.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1708,7 +2385,11 @@
           "relative_path": "api/NRules.RuleRepositoryExtensions.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleRepositoryExtensions",
+      "Summary": "<p sourcefile=\"api/NRules.RuleRepositoryExtensions.yml\" sourcestartlinenumber=\"1\">Extension methods on <xref href=\"NRules.RuleModel.IRuleRepository\" data-throw-if-not-resolved=\"false\"></xref> to simplify working with rules.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1718,7 +2399,11 @@
           "relative_path": "api/NRules.RuleRhsExpressionEvaluationException.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.RuleRhsExpressionEvaluationException",
+      "Summary": "<p sourcefile=\"api/NRules.RuleRhsExpressionEvaluationException.yml\" sourcestartlinenumber=\"1\">Represents errors that occur while evaluating rule right-hand side expression.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1728,7 +2413,11 @@
           "relative_path": "api/NRules.Testing.FactConstraint-1.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.FactConstraint<TFact>",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.FactConstraint-1.yml\" sourcestartlinenumber=\"1\">Represents a strongly-typed constraint on facts matched by a rule.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1738,7 +2427,11 @@
           "relative_path": "api/NRules.Testing.FactConstraint.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.FactConstraint",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.FactConstraint.yml\" sourcestartlinenumber=\"1\">Represents a constraint on the facts matched by a rule.\nFact constraints are used to configure rule firing expectations.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1748,7 +2441,11 @@
           "relative_path": "api/NRules.Testing.IQualifiedRuleFiringVerification.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.IQualifiedRuleFiringVerification",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.IQualifiedRuleFiringVerification.yml\" sourcestartlinenumber=\"1\">Represents specific rule firing verification that uses qualified rule firing expectations.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1758,7 +2455,11 @@
           "relative_path": "api/NRules.Testing.IRuleAsserter.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.IRuleAsserter",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.IRuleAsserter.yml\" sourcestartlinenumber=\"1\">Abstracts assertion logic for the specific testing/assertion framework.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1768,7 +2469,11 @@
           "relative_path": "api/NRules.Testing.IRuleFiringVerification.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.IRuleFiringVerification",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.IRuleFiringVerification.yml\" sourcestartlinenumber=\"1\">Represents specific rule firing verification.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1778,7 +2483,11 @@
           "relative_path": "api/NRules.Testing.IRuleInvocationRecorder.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.IRuleInvocationRecorder",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.IRuleInvocationRecorder.yml\" sourcestartlinenumber=\"1\">Controls the recording of rule invocations and provides access to the recorded invocations.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1788,7 +2497,11 @@
           "relative_path": "api/NRules.Testing.IRuleSequenceFiringVerification.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.IRuleSequenceFiringVerification",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.IRuleSequenceFiringVerification.yml\" sourcestartlinenumber=\"1\">Fluent interface to build exact rule sequence firing verification.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1798,7 +2511,11 @@
           "relative_path": "api/NRules.Testing.IRulesFiringVerification-1.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.IRulesFiringVerification<TVerification>",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.IRulesFiringVerification-1.yml\" sourcestartlinenumber=\"1\">Fluent interface to build rules firing verification.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1808,7 +2525,11 @@
           "relative_path": "api/NRules.Testing.IRulesFiringVerification.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.IRulesFiringVerification",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.IRulesFiringVerification.yml\" sourcestartlinenumber=\"1\">Fluent interface to build specific rule firing verification.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1818,7 +2539,11 @@
           "relative_path": "api/NRules.Testing.IRulesTestSetup.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.IRulesTestSetup",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.IRulesTestSetup.yml\" sourcestartlinenumber=\"1\">Sets up rules test.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1828,7 +2553,11 @@
           "relative_path": "api/NRules.Testing.IRulesUnderTest.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.IRulesUnderTest",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.IRulesUnderTest.yml\" sourcestartlinenumber=\"1\">Represents the rules under test.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1838,7 +2567,11 @@
           "relative_path": "api/NRules.Testing.IRulesVerification.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.IRulesVerification",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.IRulesVerification.yml\" sourcestartlinenumber=\"1\">Verifies recorded rules invocations against expectations.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1848,7 +2581,11 @@
           "relative_path": "api/NRules.Testing.Matched.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.Matched",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.Matched.yml\" sourcestartlinenumber=\"1\">Fluent builder for specifying fact constraints in a rule firing expectation.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1858,7 +2595,11 @@
           "relative_path": "api/NRules.Testing.RuleAssertResult.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.RuleAssertResult",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.RuleAssertResult.yml\" sourcestartlinenumber=\"1\">Represents the result for a rule firing assertion.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1868,7 +2609,11 @@
           "relative_path": "api/NRules.Testing.RuleAssertStatus.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.RuleAssertStatus",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.RuleAssertStatus.yml\" sourcestartlinenumber=\"1\">Represents assertion outcome (pass/fail).</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1878,7 +2623,11 @@
           "relative_path": "api/NRules.Testing.RuleAssertionException.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.RuleAssertionException",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.RuleAssertionException.yml\" sourcestartlinenumber=\"1\">Exception that represents a violation of rule firing expectations.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1888,7 +2637,11 @@
           "relative_path": "api/NRules.Testing.RuleInfo.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.RuleInfo",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.RuleInfo.yml\" sourcestartlinenumber=\"1\">Information about a rule under test.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1898,7 +2651,11 @@
           "relative_path": "api/NRules.Testing.RulesTestFixture.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.RulesTestFixture",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.RulesTestFixture.yml\" sourcestartlinenumber=\"1\">Fixture to test rules.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1908,7 +2665,11 @@
           "relative_path": "api/NRules.Testing.RulesTestHarness.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.RulesTestHarness",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.RulesTestHarness.yml\" sourcestartlinenumber=\"1\">Rules under test compiled into a rules engine session along with the means to verify rules firing.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1918,7 +2679,11 @@
           "relative_path": "api/NRules.Testing.Times.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing.Times",
+      "Summary": "<p sourcefile=\"api/NRules.Testing.Times.yml\" sourcestartlinenumber=\"1\">Fluent builder for specifying the number of rule invocations in a rule firing expectation.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1928,7 +2693,11 @@
           "relative_path": "api/NRules.Testing.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules.Testing",
+      "Summary": "\n<p sourcefile=\"apidoc/NRules.Testing.md\" sourcestartlinenumber=\"5\">Contains types that enable testing of rules authored using internal DSL.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1938,7 +2707,11 @@
           "relative_path": "api/NRules.html"
         }
       },
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NRules",
+      "Summary": "\n<p sourcefile=\"apidoc/NRules.md\" sourcestartlinenumber=\"5\">Contains types that implement runtime components of the rules engine.</p>\n"
     },
     {
       "type": "Conceptual",

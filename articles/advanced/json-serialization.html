@@ -98,7 +98,7 @@ var json = JsonSerializer.Serialize(rule, options);
 var ruleClone = JsonSerializer.Deserialize&lt;IRuleDefinition&gt;(json, options);
 </code></pre>
 <h2 id="type-serialization">Type Serialization</h2>
-<p>While the above code works, the default serialization of CLR type names is quite verbose, e.g. <code>System.Console, System.Console, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</code>. You can use the <a class="xref" href="../../api/NRules.Json.TypeResolver.html">TypeResolver</a> to configure aliases for known types, and pass it to the serializer setup method.</p>
+<p>While the above code works, the default serialization of CLR type names is quite verbose, e.g. <code>System.Console, System.Console, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</code>. You can use the <a class="xref" href="../../api/NRules.Json.TypeResolver.html">TypeResolver</a> to configure aliases for known types, and pass it to the serializer setup method.</p>
 <pre><code class="lang-c#">var typeResolver = new TypeResolver();
 typeResolver.RegisterDefaultAliases();
 typeResolver.RegisterAlias(&quot;Customer&quot;, typeof(Customer));

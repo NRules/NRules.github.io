@@ -165,17 +165,17 @@ Also, events for all sessions are exposed via the <a class="xref" href="../api/N
 <tr>
 <td>Expression Trace Events</td>
 <td>LhsExpressionEvaluatedEvent</td>
-<td>Raised after a left-hand side expression is evaluated (i.e. a rule's condition, binding expression or aggregation expression).<br>:warning: Using this event handler may affect engine's performance.</td>
+<td>Raised after a left-hand side expression is evaluated (i.e. a rule's condition, binding expression or aggregation expression).<br>⚠️ Using this event handler may affect engine's performance.</td>
 </tr>
 <tr>
 <td>Expression Trace Events</td>
 <td>AgendaExpressionEvaluatedEvent</td>
-<td>Raised after an agenda expression is evaluated (i.e. a rule's filter expression).<br>:warning: Using this event handler may affect engine's performance.</td>
+<td>Raised after an agenda expression is evaluated (i.e. a rule's filter expression).<br>⚠️ Using this event handler may affect engine's performance.</td>
 </tr>
 <tr>
 <td>Expression Trace Events</td>
 <td>RhsExpressionEvaluatedEvent</td>
-<td>Raised after a right-hand side expression is evaluated (i.e. a rule's action).<br>:warning: Using this event handler may affect engine's performance.</td>
+<td>Raised after a right-hand side expression is evaluated (i.e. a rule's action).<br>⚠️ Using this event handler may affect engine's performance.</td>
 </tr>
 </tbody>
 </table>
@@ -225,7 +225,7 @@ Console.WriteLine($&quot;Node {node.Id}:{node.NodeType}. ElementCount={nodeMetri
 <h2 id="debugger-visualizer-for-visual-studio">Debugger Visualizer for Visual Studio</h2>
 <p>Debugger visualiser is an add-on component for Visual Studio that adds visualization capabilities for certain .NET types.
 Debugger visualizer that comes with NRules adds such visualization capability for <a class="xref" href="../api/NRules.ISession.html">ISession</a> and <a class="xref" href="../api/NRules.ISessionFactory.html">ISessionFactory</a> types. It also requires a '<a href="http://en.wikipedia.org/wiki/DGML">DGML</a> editor' feature, which must be enabled when installing Visual Studio. Ensure <code>.dgml</code> files are properly associated with Visual Studio, so that the generated Rete graph opens correctly.</p>
-<p>NRules debugger visualiser is supported for Visual Studio 2022 and therefore is Windows only.</p>
+<p>NRules debugger visualiser is supported for Visual Studio 2026 and therefore is Windows only.</p>
 <p>NRules debugger visualizer is not packaged, so you need to clone NRules git repository from GitHub and build it yourself. Make sure to clone exactly the same version of the repo as the version of NRules library you are using in your project.
 To build NRules debugger visualizer, first build NRules:</p>
 <pre><code class="lang-console">build.bat
